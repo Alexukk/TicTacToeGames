@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f1d5a12b-a9f0-472c-8cd6-428434ed2317" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/TicTacToe games.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/TicTacToe.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/out/production/TicTacToe games/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/out/production/TicTacToe games/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/out/production/TicTacToe games/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/out/production/TicTacToe games/TicTacToe games.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe JAVA/out/production/TicTacToe games/TicTacToe.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="33hnBa829NwUNVJy3KWl7qvlp7a" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.TicTacToe.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/User/Desktop/TicTacToe games"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f1d5a12b-a9f0-472c-8cd6-428434ed2317" name="Changes" comment="" />
+      <created>1759778036188</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759778036188</updated>
+    </task>
+    <servers />
+  </component>
+</project>
